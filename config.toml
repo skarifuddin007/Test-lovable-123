@@ -1,0 +1,4 @@
+project_id = "zucfxuhwogjljwbvfwda"
+
+[functions.creem-webhook]
+verify_jwt = false
